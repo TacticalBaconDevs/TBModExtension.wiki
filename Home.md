@@ -11,10 +11,10 @@ Welcome to the TBModExtension wiki!
 
 # Important things
 ## reserved fncs
-- status
+- status [syncTask]
     - **explanation:** returns the taskStatus of the taskId (QUEUE -> [CUSTOM_STATUS] -> DONE/ERROR)
     - **Parameter1:** taskId (integer)
-- check
+- check [syncTask]
     - **explanation:** returns if the extension is loaded
     - **Parameter1:** dllName (string)
 
