@@ -12,7 +12,7 @@ Welcome to the TBModExtension wiki!
 # Important things
 ## reserved fncs
 - status
-    - **explanation:** returns the taskStatus of the taskId (QUEUE -> [CUSTOM] -> DONE/ERROR)
+    - **explanation:** returns the taskStatus of the taskId (QUEUE -> [CUSTOM_STATUS] -> DONE/ERROR)
     - **Parameter1:** taskId (integer)
 - check
     - **explanation:** returns if the extension is loaded
