@@ -1,7 +1,7 @@
 Welcome to the TBModExtension wiki!
 
 # Create a extension
-1. create a visual studio framework dll
+1. create a visual studio framework dll with the name TBModExtension_<YOUR_NAME>.dll
 2. create a class with the name "TBModExtensionAPI" or "TBModExtensionAPI_v*"
 3. copy the fields and methods of the newest/highest API from here: [APIs](https://github.com/TacticalBaconDevs/TBModExtension/tree/master/APIs) 
 4. build your dll
